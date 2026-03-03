@@ -5,6 +5,11 @@
 
 A recipe of sweet, half-moon-shaped dumplings with cherry.
 
+## [Chocolate Chip Cookies](https://natashaskitchen.com/soft-chocolate-chip-cookies-recipe/)
+[Archived Link](https://web.archive.org/web/20260210083134/https://natashaskitchen.com/soft-chocolate-chip-cookies-recipe/)
+
+It’s the only chocolate chip cookie recipe you’ll ever need.
+
 ## [Crustless Quiche with Spinach and Mushrooms](https://www.themediterraneandish.com/mushroom-spinach-crustless-quiche/)
 [Archived Link](https://web.archive.org/web/20240802010738/https://www.themediterraneandish.com/mushroom-spinach-crustless-quiche/)
 
