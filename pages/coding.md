@@ -14,3 +14,8 @@ A simple coding program with a graphical interface.
 [Archived Link](https://web.archive.org/web/20210607193108/https://www.vulkan.org/tools)
 
 A website containing GPU resources for Vulkan.
+
+## [W3 Mark-Up Validation Service](https://validator.w3.org/)
+[Archived Link](https://web.archive.org/web/20260302231805/https://validator.w3.org/)
+
+A service for validating HTML mark-up.
