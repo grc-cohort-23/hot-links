@@ -19,3 +19,7 @@ An easy recipe to make delicious Potato Puncakes, Draniki!
 [Archived Link](https://web.archive.org/web/20240227143637/https://tastesbetterfromscratch.com/mississippi-mud-brownies/)
 
 My grandmas mississippi mud recipe is a lot different. This one has marshmallows?
+
+## [Romanian Filled Donuts - "Gogoși"](https://food52.com/recipes/40642-gogo-i)
+
+Traditional Romanian homemade donuts, great with jam, Nutella, or any other filling!
