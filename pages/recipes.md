@@ -5,6 +5,11 @@
 
 A recipe of sweet, half-moon-shaped dumplings with cherry.
 
+## [Congee (Savory Rice Porridge)](https://www.chinasichuanfood.com/how-to-make-congee-rice-porridge/)
+[Archived Link](https://web.archive.org/web/20260302073750/https://www.chinasichuanfood.com/how-to-make-congee-rice-porridge/)
+
+This Chinese dish is a savory rice porridge -- a great dish for cold weather.
+
 ## [Crustless Quiche with Spinach and Mushrooms](https://www.themediterraneandish.com/mushroom-spinach-crustless-quiche/)
 [Archived Link](https://web.archive.org/web/20240802010738/https://www.themediterraneandish.com/mushroom-spinach-crustless-quiche/)
 
