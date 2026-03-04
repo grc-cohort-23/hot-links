@@ -24,3 +24,8 @@ A Tech/House mix I enjoy made by my cousin CJ!
 [Archived Link](https://web.archive.org/web/20240229180044/https://www.sakuraofamerica.com/product/koi-water-color-field-sketch-kit/)
 
 A travel watercolor kit that I enjoy using.
+
+## [Friday Night Fluffin': V3](https://gamebanana.com/mods/437738)
+[Archived Link](https://web.archive.org/web/20230412232353/https://gamebanana.com/mods/437738)
+
+A Friday Night Funkin' mod that I contributed music to as "sodatax". 
