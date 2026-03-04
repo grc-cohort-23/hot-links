@@ -5,6 +5,11 @@
 
 A small visual tutorial on how to draw a cat.
 
+## [How to Draw Hair (Realistically!)](https://www.thedrawingsource.com/how-to-draw-hair.html)
+[Archived Link](https://web.archive.org/web/20260206174243/https://www.thedrawingsource.com/how-to-draw-hair.html)
+
+A visual tutorial on how to draw realistic hair.
+
 ## [How to Draw a Rat](https://www.deviantart.com/nezupanda/art/Rat-Tutorial-290900060)
 [Archived Link](https://web.archive.org/web/20240627000346/https://www.deviantart.com/nezupanda/art/Rat-Tutorial-290900060)
 
