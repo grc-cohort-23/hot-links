@@ -1,5 +1,10 @@
 # Art and Drawing Tutorials
 
+##[Ash's Guide to RPG Personality and Background](https://www.ashami.com/rpg)
+[Archived Link](https://web.archive.org/web/20250913221527/https://www.ashami.com/rpg)
+
+A helpful guide to creating an interesting tabletop game character. Also useful for writers.
+
 ## [How to Draw a Cat](https://www.toadhollowstudio.com/wp_blog/draw-cat-step/)
 [Archived Link](http://web.archive.org/web/20240624174628/https://www.toadhollowstudio.com/wp_blog/draw-cat-step/)
 
