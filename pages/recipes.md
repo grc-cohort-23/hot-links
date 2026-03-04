@@ -15,6 +15,11 @@ A great easy vegetarian recipe that's a real crowd-pleaser!
 
 An easy recipe to make delicious Potato Puncakes, Draniki!
 
+## [Lemon Bars](https://preppykitchen.com/lemon-bars/)
+[Archived Link](https://web.archive.org/web/20260225144810/https://preppykitchen.com/lemon-bars/)
+
+Bright, tangy lemon bars with a buttery shortbread crust.
+
 ## [Mississippi Mud Brownies](https://tastesbetterfromscratch.com/mississippi-mud-brownies/)
 [Archived Link](https://web.archive.org/web/20240227143637/https://tastesbetterfromscratch.com/mississippi-mud-brownies/)
 
