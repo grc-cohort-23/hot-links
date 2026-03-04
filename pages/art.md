@@ -10,6 +10,11 @@ A small visual tutorial on how to draw a cat.
 
 A small visual tutorial on how to draw a rat.
 
+## [Italian Poetry](https://dante.princeton.edu/pdp/vnuova.html)
+[Archived Link](https://web.archive.org/web/20260217002640/https://dante.princeton.edu/pdp/vnuova.html)
+
+A collection of Dante's poems and lyrics written in Italian and English side by side
+
 ## [Mona Lisa Wikipedia](https://en.wikipedia.org/wiki/Mona_Lisa)
 [Archived Link](https://web.archive.org/web/20240804032632/https://en.wikipedia.org/wiki/Mona_Lisa)
 
@@ -24,3 +29,4 @@ A Tech/House mix I enjoy made by my cousin CJ!
 [Archived Link](https://web.archive.org/web/20240229180044/https://www.sakuraofamerica.com/product/koi-water-color-field-sketch-kit/)
 
 A travel watercolor kit that I enjoy using.
+
