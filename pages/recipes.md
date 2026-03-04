@@ -19,3 +19,8 @@ An easy recipe to make delicious Potato Puncakes, Draniki!
 [Archived Link](https://web.archive.org/web/20240227143637/https://tastesbetterfromscratch.com/mississippi-mud-brownies/)
 
 My grandmas mississippi mud recipe is a lot different. This one has marshmallows?
+
+## [Kimchi Pancakes](https://www.maangchi.com/recipe/kimchijeon)
+[Archived Link](https://web.archive.org/web/20250320051413/https://www.maangchi.com/recipe/kimchijeon)
+
+A tasty recipe for kimchi pancakes!
