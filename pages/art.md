@@ -24,3 +24,7 @@ A Tech/House mix I enjoy made by my cousin CJ!
 [Archived Link](https://web.archive.org/web/20240229180044/https://www.sakuraofamerica.com/product/koi-water-color-field-sketch-kit/)
 
 A travel watercolor kit that I enjoy using.
+
+## [How to Draw Seahawk](https://dragoart.com/tut/how-to-draw-the-seahawks-19128)[Archived Link](https://web.archive.org/web/20260208165336/https://dragoart.com/tut/how-to-draw-the-seahawks-19128)
+
+6 easy steps to draw the logo
