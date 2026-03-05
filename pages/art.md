@@ -5,6 +5,11 @@
 
 A small visual tutorial on how to draw a cat.
 
+## [How to Draw a Dragon](https://easydrawforkids.com/how-to-draw-a-dragon/)
+[Archived Link](https://web.archive.org/web/20231210171404/https://easydrawforkids.com/how-to-draw-a-dragonfly-easy/)
+
+A kid friendly tutorial on how to draw a dragon.
+
 ## [How to Draw a Rat](https://www.deviantart.com/nezupanda/art/Rat-Tutorial-290900060)
 [Archived Link](https://web.archive.org/web/20240627000346/https://www.deviantart.com/nezupanda/art/Rat-Tutorial-290900060)
 
