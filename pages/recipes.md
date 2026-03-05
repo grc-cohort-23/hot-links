@@ -1,5 +1,10 @@
 # Recipes
 
+## [Apple And Honey Dumplings](https://www.sonyasanford.com/recipes/2024/9/19/apple-and-honey-dumplings)
+[Archived Link](https://web.archive.org/web/20260305081720/https://www.sonyasanford.com/recipes/2024/9/19/apple-and-honey-dumplings)
+
+A great recipe of dumplings made by apple & honey!
+
 ## [Cherry Vareniki](https://www.sonyasanford.com/recipes/2023/5/30/cherry-vareniki)
 [Archived Link](https://web.archive.org/web/20240129220841/https://www.sonyasanford.com/recipes/2023/5/30/cherry-vareniki)
 
