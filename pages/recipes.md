@@ -1,5 +1,10 @@
 # Recipes
 
+## [Alfredo Sauce](https://thesaltymarshmallow.com/best-homemade-alfredo-sauce/)
+[Archived Link](https://web.archive.org/web/20260227011057/https://thesaltymarshmallow.com/best-homemade-alfredo-sauce/)
+
+A recipe for homemade alfredo sauce.
+
 ## [Cherry Vareniki](https://www.sonyasanford.com/recipes/2023/5/30/cherry-vareniki)
 [Archived Link](https://web.archive.org/web/20240129220841/https://www.sonyasanford.com/recipes/2023/5/30/cherry-vareniki)
 
