@@ -24,3 +24,8 @@ A Tech/House mix I enjoy made by my cousin CJ!
 [Archived Link](https://web.archive.org/web/20240229180044/https://www.sakuraofamerica.com/product/koi-water-color-field-sketch-kit/)
 
 A travel watercolor kit that I enjoy using.
+
+## [Tiger](https://thevirtualinstructor.com/how-to-draw-tiger-colored-pencils.html)
+[Archived Link](https://web.archive.org/web/20260217070149/https://thevirtualinstructor.com/how-to-draw-tiger-colored-pencils.html)
+
+How to draw a Tiger
