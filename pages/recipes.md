@@ -15,6 +15,12 @@ A great easy vegetarian recipe that's a real crowd-pleaser!
 
 An easy recipe to make delicious Potato Puncakes, Draniki!
 
+##[Lemon Cake Recipe](https://www.allrecipes.com/recipe/273698/simple-lemon-cake/)
+[Archived Link](https://web.archive.org/web/20251114022330*/https://www.allrecipes.com/recipe/273698/simple-lemon-cake/)
+
+An easy recipe to make delicious Lemon Cake
+
+
 ## [Mississippi Mud Brownies](https://tastesbetterfromscratch.com/mississippi-mud-brownies/)
 [Archived Link](https://web.archive.org/web/20240227143637/https://tastesbetterfromscratch.com/mississippi-mud-brownies/)
 
